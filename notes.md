@@ -1,0 +1,6 @@
+"# Notes - Lab Git 1" 
+"" 
+"- Git a 3 zones : r‚pertoire de travail, staging, d‚p“t" 
+"- git add pr‚pare les fichiers avant le commit" 
+"- git push envoie les commits sur GitHub" 
+"- Ne jamais committer un token ou une cl‚ API" 
