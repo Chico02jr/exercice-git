@@ -1,1 +1,7 @@
 "Bienvenue dans mon premier d‚p“t Git !" 
+"" 
+"## Objectif" 
+"Apprendre Git pas … pas." 
+"" 
+"## Auteur" 
+"Ton Pr‚nom NOM - L3 GLSI" 
